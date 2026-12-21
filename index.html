@@ -1,206 +1,192 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Daily Notes</title>
-
-    <style>
-        body{
-            font-family: Arial, Helvetica, sans-serif;
-            max-width:900px;
-            margin:auto;
-            padding:40px 20px;
-            line-height:1.7;
-            color:#333;
-            background:#fafafa;
-        }
-
-        h1,h2{
-            color:#222;
-        }
-
-        h1{
-            border-bottom:2px solid #ddd;
-            padding-bottom:10px;
-        }
-
-        a{
-            color:#1565c0;
-        }
-
-        .box{
-            background:white;
-            padding:25px;
-            border-radius:10px;
-            box-shadow:0 2px 8px rgba(0,0,0,.08);
-        }
-
-        footer{
-            margin-top:40px;
-            color:#777;
-        }
-    </style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Daily Notes</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --accent: #0969da;
+      --card: #f6f8fa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --card: #161b22;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+    p, li {
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+    code {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 0.9em;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .contact-box {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 12px;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
 </head>
-
 <body>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Effective Date:</strong> December 21, 2026 &nbsp;|&nbsp; <strong>Application:</strong> Daily Notes</p>
 
-<div class="box">
+    <p>
+      This Privacy Policy explains how <strong>Daily Notes</strong> ("the Application"), developed by
+      <strong>ozdemirmt99</strong> ("the Developer"), handles information when you use the Application.
+    </p>
 
-<h1>Privacy Policy</h1>
+    <h2>1. Information Stored in the Application</h2>
+    <p>
+      The Application allows users to create, view, and delete personal notes. When using the Application,
+      the following information is stored <strong>exclusively on your device</strong>:
+    </p>
+    <ul>
+      <li>Username</li>
+      <li>Password (used locally to lock access to the Application)</li>
+      <li>Note titles, contents, and dates</li>
+    </ul>
+    <p>
+      The Developer does not receive, upload, synchronize, or access this information.
+    </p>
 
-<p><strong>Effective Date:</strong> July 28, 2026</p>
+    <h2>2. Local Data Storage and Security</h2>
+    <p>
+      All user data is stored locally using an SQLite (Room) database on your device. The Application does not
+      operate its own remote server and does not transmit your notes, username, or password over the Internet.
+    </p>
+    <p>
+      Because login credentials and notes are stored locally on your device, maintaining the physical and
+      operating system security of your device (such as using a screen lock) is your responsibility.
+    </p>
 
-<p>
-Daily Notes ("Application") respects your privacy.
-This Privacy Policy explains what information is collected,
-how it is used, and how it is protected.
-</p>
+    <h2>3. Device Backups</h2>
+    <p>
+      Depending on your Android operating system settings, Android Auto Backup may automatically back up the
+      Application's local database to your personal Google account. This process is managed solely by the
+      operating system; the Developer has no access to these backups.
+    </p>
 
-<h2>1. Information Stored in the Application</h2>
+    <h2>4. Permissions</h2>
+    <p>The Application requests the following permissions:</p>
+    <ul>
+      <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: Used solely to load and display advertisements via Google AdMob.</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob to access the device's Advertising ID for advertising, analytics, and fraud prevention purposes.</li>
+    </ul>
 
-<p>
-The Application allows users to create, edit and manage personal notes.
-</p>
+    <h2>5. Advertising and Third-Party Services (Google AdMob)</h2>
+    <p>
+      The Developer does not sell, rent, transfer, or share your notes or login credentials with any third party.
+      The only third-party service integrated into the Application is <strong>Google AdMob</strong> for displaying advertisements.
+    </p>
+    <p>Google AdMob may automatically collect and share certain data (encrypted in transit), including:</p>
+    <ul>
+      <li>Approximate location (derived from IP address)</li>
+      <li>App interactions (such as advertisement impressions and clicks)</li>
+      <li>Crash logs and diagnostics (performance data)</li>
+      <li>Device or other IDs (including Advertising ID)</li>
+    </ul>
+    <p>For more information on how Google collects and processes data, please review:</p>
+    <ul>
+      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+      <li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
+    </ul>
+    <p>
+      You can reset your Advertising ID or opt out of personalized advertising at any time through your Android
+      device's <strong>Settings &gt; Google &gt; Ads</strong> menu.
+    </p>
 
-<p>
-When the Application is used, the following information may be stored:
-</p>
+    <h2>6. Data Retention and Deletion</h2>
+    <p>
+      Your notes and local credentials remain on your device until you delete individual notes inside the Application,
+      clear the Application's storage, or uninstall the Application from your device.
+    </p>
 
-<ul>
-    <li>Username</li>
-    <li>Password</li>
-    <li>Note titles</li>
-    <li>Note contents</li>
-</ul>
+    <h2>7. Children's Privacy</h2>
+    <p>
+      The Application is not directed to children under the age of 13. The Developer does not knowingly collect
+      personal information from children.
+    </p>
 
-<p>
-This information is stored <strong>only on your device</strong>.
-The developer does not receive, upload, synchronize or access this information.
-</p>
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      This Privacy Policy may be updated from time to time. Any changes will be published on this page together
+      with an updated effective date.
+    </p>
 
-<h2>2. Local Data Storage</h2>
+    <h2>9. Contact</h2>
+    <div class="contact-box">
+      <p style="margin: 0;">
+        If you have any questions regarding this Privacy Policy, please contact:<br>
+        <strong>Email:</strong> <a href="mailto:ozdemirmt99@gmail.com">ozdemirmt99@gmail.com</a>
+      </p>
+    </div>
 
-<p>
-All user data is stored locally using an SQLite database on the user's device.
-</p>
-
-<p>
-The Application does not use its own server and does not send your notes,
-username or password over the Internet.
-</p>
-
-<h2>3. Username and Password</h2>
-
-<p>
-When the Application is opened for the first time,
-the user creates a username and password.
-These credentials are used only for accessing the Application locally.
-</p>
-
-<p>
-Users can change their username and password at any time from within the Application.
-</p>
-
-<h2>4. Data Sharing</h2>
-
-<p>
-The developer does not sell, rent, transfer or share your notes or login information
-with any third party.
-</p>
-
-<p>
-The only third-party service used by the Application is Google AdMob for displaying advertisements.
-</p>
-
-<h2>5. Advertising (Google AdMob)</h2>
-
-<p>
-The Application displays banner advertisements using Google AdMob.
-</p>
-
-<p>
-Google AdMob may automatically collect certain information including:
-</p>
-
-<ul>
-    <li>Advertising ID</li>
-    <li>IP Address</li>
-    <li>Device information</li>
-    <li>Operating system information</li>
-    <li>Diagnostic information</li>
-    <li>Advertisement interaction data</li>
-</ul>
-
-<p>
-This information is collected and processed by Google in accordance with Google's own Privacy Policy.
-</p>
-
-<p>
-Google Privacy Policy:
-<br><br>
-
-<a href="https://policies.google.com/privacy" target="_blank">
-https://policies.google.com/privacy
-</a>
-
-</p>
-
-<h2>6. Data Security</h2>
-
-<p>
-Reasonable measures are taken to protect the information stored on your device.
-However, since all application data is stored locally,
-the security of your device is your responsibility.
-</p>
-
-<h2>7. Data Retention and Deletion</h2>
-
-<p>
-Your notes remain on your device until you delete them.
-Removing the Application from your device may also remove all locally stored data,
-depending on your device and operating system.
-</p>
-
-<h2>8. Children's Privacy</h2>
-
-<p>
-The Application is not specifically intended for children under the age of 13.
-The developer does not knowingly collect personal information from children.
-</p>
-
-<h2>9. Changes to this Privacy Policy</h2>
-
-<p>
-This Privacy Policy may be updated from time to time.
-Any changes will be published on this page together with the updated effective date.
-</p>
-
-<h2>10. Contact</h2>
-
-<p>
-If you have any questions regarding this Privacy Policy,
-please contact:
-</p>
-
-<p>
-
-<strong>Email:</strong><br>
-
-<a href="mailto:ozdemirmt99@gmail.com">
-ozdemirmt99@gmail.com
-</a>
-
-</p>
-
-<footer>
-
-Last Updated: July 28, 2026
-
-</footer>
-
-</div>
-
+    <footer>
+      Last Updated: December 21, 2026
+    </footer>
+  </main>
 </body>
 </html>
