@@ -91,7 +91,7 @@
 <body>
   <main class="container">
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Effective Date:</strong> December 21, 2026 &nbsp;|&nbsp; <strong>Application:</strong> Daily Notes</p>
+    <p class="meta"><strong>Effective Date:</strong> December 26, 2026 &nbsp;|&nbsp; <strong>Application:</strong> Daily Notes</p>
 
     <p>
       This Privacy Policy explains how <strong>Daily Notes</strong> ("the Application"), developed by
@@ -100,7 +100,7 @@
 
     <h2>1. Information Stored in the Application</h2>
     <p>
-      The Application allows users to create, view, and delete personal notes. When using the Application,
+      The Application allows users to create, view, edit, and delete personal notes. When using the Application,
       the following information is stored <strong>exclusively on your device</strong>:
     </p>
     <ul>
@@ -118,15 +118,29 @@
       operate its own remote server and does not transmit your notes, username, or password over the Internet.
     </p>
     <p>
-      Because login credentials and notes are stored locally on your device, maintaining the physical and
-      operating system security of your device (such as using a screen lock) is your responsibility.
+      Starting with version 1.1, passwords are stored as salted PBKDF2 hashes
+      (<code>PBKDF2WithHmacSHA256</code> on Android 8.0 / API 26 and above, and
+      <code>PBKDF2WithHmacSHA1</code> on Android 7.0–7.1 / API 24–25) instead of plain text.
+      If you previously created an account in version 1.0, your stored password is automatically upgraded to a
+      salted PBKDF2 hash on your next successful sign-in.
+    </p>
+    <p>
+      Because usernames, notes, and hashed credentials remain stored locally in an unencrypted Room database on
+      your device, maintaining the physical and operating system security of your device (such as using a screen
+      lock) is your responsibility.
     </p>
 
-    <h2>3. Device Backups</h2>
+    <h2>3. Device Backups and Transfers</h2>
     <p>
-      Depending on your Android operating system settings, Android Auto Backup may automatically back up the
-      Application's local database to your personal Google account. This process is managed solely by the
-      operating system; the Developer has no access to these backups.
+      Starting with version 1.1, Android Auto Backup (<code>android:allowBackup="false"</code>) and
+      device-to-device data transfers are disabled for the Application's local data through the Android backup
+      and data extraction rules. Your notes and local credentials are not automatically backed up to your Google
+      account or transferred to another device.
+    </p>
+    <p>
+      Earlier versions (prior to version 1.1) did not explicitly exclude the local database from Android Auto
+      Backup. If you used an earlier version, previously created system backups are managed solely by the Android
+      operating system and your Google account settings; the Developer has no access to them.
     </p>
 
     <h2>4. Permissions</h2>
@@ -138,55 +152,4 @@
 
     <h2>5. Advertising and Third-Party Services (Google AdMob)</h2>
     <p>
-      The Developer does not sell, rent, transfer, or share your notes or login credentials with any third party.
-      The only third-party service integrated into the Application is <strong>Google AdMob</strong> for displaying advertisements.
-    </p>
-    <p>Google AdMob may automatically collect and share certain data (encrypted in transit), including:</p>
-    <ul>
-      <li>Approximate location (derived from IP address)</li>
-      <li>App interactions (such as advertisement impressions and clicks)</li>
-      <li>Crash logs and diagnostics (performance data)</li>
-      <li>Device or other IDs (including Advertising ID)</li>
-    </ul>
-    <p>For more information on how Google collects and processes data, please review:</p>
-    <ul>
-      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-      <li>How Google uses information from sites or apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></li>
-    </ul>
-    <p>
-      You can reset your Advertising ID or opt out of personalized advertising at any time through your Android
-      device's <strong>Settings &gt; Google &gt; Ads</strong> menu.
-    </p>
-
-    <h2>6. Data Retention and Deletion</h2>
-    <p>
-      Your notes and local credentials remain on your device until you delete individual notes inside the Application,
-      clear the Application's storage, or uninstall the Application from your device.
-    </p>
-
-    <h2>7. Children's Privacy</h2>
-    <p>
-      The Application is not directed to children under the age of 13. The Developer does not knowingly collect
-      personal information from children.
-    </p>
-
-    <h2>8. Changes to This Privacy Policy</h2>
-    <p>
-      This Privacy Policy may be updated from time to time. Any changes will be published on this page together
-      with an updated effective date.
-    </p>
-
-    <h2>9. Contact</h2>
-    <div class="contact-box">
-      <p style="margin: 0;">
-        If you have any questions regarding this Privacy Policy, please contact:<br>
-        <strong>Email:</strong> <a href="mailto:ozdemirmt99@gmail.com">ozdemirmt99@gmail.com</a>
-      </p>
-    </div>
-
-    <footer>
-      Last Updated: December 21, 2026
-    </footer>
-  </main>
-</body>
-</html>
+      The Developer does not sell, rent
